@@ -1,3 +1,4 @@
 # Links
-- Site: [https://www.qivada.com/](https://www.qivada.com/)
-- ADA: [https://ada.qivada.com/](https://ada.qivada.com/)
+- [Qivada](https://www.qivada.com/)
+- [ADA Portal](https://ada.qivada.com/)
+- [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/qivadaoy1645631381072.qivada-ada?tab=Overview)
